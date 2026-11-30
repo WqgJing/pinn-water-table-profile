@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Classical inversion of the water-table path with the FEM (lab notes, Step 5 PLAN): the top sensor is a Dirichlet
+"""Classical inversion of the water-table path with the FEM: the top sensor is a Dirichlet
 boundary, the deeper sensor(s) are fitted by Levenberg-Marquardt over the same spline coefficients as the PINN.
 
 Data: exactly those of a PINN run (build() of scripts/train_profile.py on that run's config.yaml): same noisy readings,
